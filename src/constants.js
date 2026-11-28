@@ -41,6 +41,8 @@ import langChain from "./assets/langChain.png"
 import langGraph from "./assets/langgraph.png"
 import rag from "./assets/rag.png"
 import vectordb from "./assets/vectordb.jpeg"
+import fresherAi from "./assets/fresherai.png"
+import saiket from "./assets/saiket.jpeg"
 
 // Experience Section Logo's
 import webverseLogo from "./assets/webverse_logo-ChR_IocP.png";
@@ -164,6 +166,18 @@ export const experiences = [
     date: "September 2021 - November 2021",
     desc: "Designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
     skills: ["HTML", "CSS", "Javascript", "Bootstrap", "Figma", "Material UI"],
+    certificateUrl: "",
+  },
+  {
+    id: 2,
+    img: saiket,
+    role: "Full Stack Developer Intern",
+    company: "SaiKet Systems",
+    type: "internship",
+    mode: "remote",
+    date: "September 2026 - December 2026",
+    desc: "Developed responsive web interfaces and end-to-end full-stack applications using React.js, Tailwind CSS, Node.js, and Express.js. Built RESTful APIs connected to PostgreSQL/MongoDB databases and implemented interactive UI workflows with client-side validation and full CRUD functionality.",
+    skills: ["MERN Stack", "CSS", "Javascript", "Bootstrap", "MongoDB", "Tailwind CSS"],
     certificateUrl: "",
   },
 ];
@@ -302,5 +316,15 @@ export const projects = [
     tags: ["MERN Stack", "Tailwind CSS", "REST APIs", "MongoDB", "OpenAI API", "AI Agents", "LLM APIs"],
     github: "https://github.com/NikhilSutawane29/genAi-jobPrep.git",
     webapp: "https://frontend-mntg.onrender.com/",
+  },
+  {
+    id: 4,
+    title: "FresherAI",
+    description:
+      "An AI-powered career preparation platform built with a Dockerized microservices architecture and an Express API Gateway routing traffic across 5 independent services. Powered by LangGraph multi-agent workflows, it delivers automated ATS resume scoring, dynamic AI mock interviews with feedback reports, and personalized learning roadmaps—backed by Upstash Redis, Firebase Auth, and Razorpay.",
+    image: fresherAi,
+    tags: ["MERN Stack", "Tailwind CSS", "REST APIs", "MongoDB", "OpenAI API", "AI Agents", "LLM APIs", "Microservices", "Docker", "Redis", "LangGraph", "Firebase", "Razorpay"],
+    github: "https://github.com/NikhilSutawane29/fresherAI",
+    webapp: "https://fresherai2.vercel.app",
   },
 ];
