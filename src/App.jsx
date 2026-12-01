@@ -2,6 +2,7 @@ import React from "react";
 import Navbar from "./components/Navbar/Navbar";
 import About from "./components/About/About";
 import Work from "./components/Project-Sec/Work";
+import DesignWork from "./components/DesignWork/DesignWork";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 import Education from "./components/Education/Education";
@@ -29,6 +30,7 @@ function App() {
         <FreelanceWork />
         <Achievements />
         <Work />
+        <DesignWork />
         <Education />
         <Contact />
         <Footer />

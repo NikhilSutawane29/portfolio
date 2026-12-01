@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="56" x2="1090" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211744"/>
+      <stop offset="1" stop-color="#100D20"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="549" y1="268" x2="1048" y2="546" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D42DB"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="779" y1="305" x2="1031" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#background)"/>
+  <circle cx="1070" cy="126" r="220" fill="#8245EC" fill-opacity=".09"/>
+  <circle cx="103" cy="822" r="252" fill="#A78BFA" fill-opacity=".05"/>
+
+  <rect x="52" y="52" width="1096" height="796" rx="28" fill="#100E1D" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <rect x="52" y="52" width="228" height="796" rx="28" fill="#171329"/>
+  <path d="M252 52h28v796h-28z" fill="#171329"/>
+
+  <rect x="83" y="83" width="43" height="43" rx="14" fill="#8245EC"/>
+  <path d="M96 105h7l9-10v20l-9-10h-7Z" stroke="#F8F7FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="140" y="111" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="23" font-weight="700">Ncard</text>
+
+  <rect x="78" y="164" width="176" height="50" rx="13" fill="#8245EC" fill-opacity=".2"/>
+  <rect x="96" y="181" width="15" height="15" rx="4" stroke="#C4B5FD" stroke-width="2"/>
+  <text x="126" y="196" fill="#E9E1FF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Overview</text>
+  <rect x="96" y="245" width="15" height="15" rx="4" stroke="#8E89A5" stroke-width="2"/>
+  <text x="126" y="259" fill="#9B96AF" font-family="Arial, sans-serif" font-size="15">My cards</text>
+  <circle cx="104" cy="315" r="8" stroke="#8E89A5" stroke-width="2"/>
+  <path d="M100 315h8m-4-4v8" stroke="#8E89A5" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="126" y="320" fill="#9B96AF" font-family="Arial, sans-serif" font-size="15">Transactions</text>
+  <path d="M96 376h16m-16-6h16m-16 12h10" stroke="#8E89A5" stroke-width="2" stroke-linecap="round"/>
+  <text x="126" y="381" fill="#9B96AF" font-family="Arial, sans-serif" font-size="15">Settings</text>
+  <path d="M78 786h176" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <circle cx="104" cy="819" r="17" fill="#37304F"/>
+  <text x="97" y="824" fill="#E9E1FF" font-family="Arial, sans-serif" font-size="12" font-weight="700">NS</text>
+  <text x="132" y="815" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Nikhil Sutawane</text>
+  <text x="132" y="833" fill="#8E89A5" font-family="Arial, sans-serif" font-size="11">Personal account</text>
+
+  <text x="322" y="120" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="29" font-weight="700">Your cards</text>
+  <text x="322" y="151" fill="#9B96AF" font-family="Arial, sans-serif" font-size="14">A simple home for all your payment cards.</text>
+  <rect x="976" y="91" width="140" height="44" rx="12" fill="#8245EC"/>
+  <path d="M997 113h16m-8-8v16" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="1021" y="118" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Add a card</text>
+
+  <rect x="322" y="190" width="512" height="298" rx="20" fill="#1A172A" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <text x="350" y="226" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="16" font-weight="600">Featured card</text>
+  <text x="350" y="248" fill="#8E89A5" font-family="Arial, sans-serif" font-size="12">Your everyday card</text>
+
+  <rect x="350" y="273" width="456" height="178" rx="20" fill="url(#purple)"/>
+  <circle cx="776" cy="302" r="86" fill="#FFFFFF" fill-opacity=".07"/>
+  <circle cx="744" cy="446" r="106" fill="#1B123C" fill-opacity=".13"/>
+  <text x="378" y="312" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="700">NCARD</text>
+  <path d="M737 307c0-14 11-25 25-25 7 0 13 3 18 8-7 6-7 19 0 25-5 5-11 8-18 8-14 0-25-11-25-24Z" fill="#F0ABFC" fill-opacity=".9"/>
+  <path d="M780 307c0-7 3-13 8-17 5 4 8 10 8 17s-3 13-8 17c-5-4-8-10-8-17Z" fill="#FFFFFF" fill-opacity=".8"/>
+  <text x="378" y="366" fill="#EEE8FF" font-family="Arial, sans-serif" font-size="12">CARD HOLDER</text>
+  <text x="378" y="389" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="600">Nikhil Sutawane</text>
+  <text x="378" y="427" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">••••  ••••  ••••  2048</text>
+  <text x="726" y="426" fill="#EEE8FF" font-family="Arial, sans-serif" font-size="11">VISA</text>
+
+  <rect x="858" y="190" width="258" height="298" rx="20" fill="#1A172A" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <text x="882" y="226" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="16" font-weight="600">Card details</text>
+  <text x="882" y="271" fill="#8E89A5" font-family="Arial, sans-serif" font-size="12">Available balance</text>
+  <text x="882" y="307" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="27" font-weight="700">$4,280.00</text>
+  <path d="M882 328h210" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <text x="882" y="358" fill="#8E89A5" font-family="Arial, sans-serif" font-size="12">Card type</text>
+  <text x="1092" y="358" fill="#E9E1FF" font-family="Arial, sans-serif" font-size="12" text-anchor="end">Everyday</text>
+  <text x="882" y="397" fill="#8E89A5" font-family="Arial, sans-serif" font-size="12">Status</text>
+  <rect x="1033" y="379" width="59" height="25" rx="12.5" fill="#34D399" fill-opacity=".12"/>
+  <circle cx="1045" cy="391" r="3" fill="#6EE7B7"/>
+  <text x="1053" y="395" fill="#6EE7B7" font-family="Arial, sans-serif" font-size="10">Active</text>
+  <rect x="882" y="427" width="210" height="37" rx="10" fill="#8245EC" fill-opacity=".18"/>
+  <text x="987" y="450" fill="#D9C9FF" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Manage card</text>
+
+  <rect x="322" y="513" width="794" height="288" rx="20" fill="#1A172A" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <text x="350" y="551" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="16" font-weight="600">Recent activity</text>
+  <text x="1045" y="551" fill="#BDA7FF" font-family="Arial, sans-serif" font-size="12" font-weight="600">View all</text>
+  <circle cx="374" cy="601" r="19" fill="#F97316" fill-opacity=".14"/>
+  <path d="M367 593v16m8-16v16m-11-12h14m-14 8h14" stroke="#FDBA74" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="410" y="597" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Coffee House</text>
+  <text x="410" y="617" fill="#8E89A5" font-family="Arial, sans-serif" font-size="11">Today, 9:42 AM</text>
+  <text x="1084" y="606" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">-$8.50</text>
+  <path d="M350 637h738" stroke="#FFFFFF" stroke-opacity=".08"/>
+
+  <circle cx="374" cy="680" r="19" fill="#3B82F6" fill-opacity=".14"/>
+  <path d="M365 680h18m-9-9v18" stroke="#93C5FD" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="410" y="676" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Online purchase</text>
+  <text x="410" y="696" fill="#8E89A5" font-family="Arial, sans-serif" font-size="11">Yesterday, 6:18 PM</text>
+  <text x="1084" y="685" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">-$42.90</text>
+  <path d="M350 716h738" stroke="#FFFFFF" stroke-opacity=".08"/>
+
+  <circle cx="374" cy="759" r="19" fill="#34D399" fill-opacity=".12"/>
+  <path d="M369 759h10m-5-5v10" stroke="#6EE7B7" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="410" y="755" fill="#F8F7FF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Payment received</text>
+  <text x="410" y="775" fill="#8E89A5" font-family="Arial, sans-serif" font-size="11">Yesterday, 10:03 AM</text>
+  <text x="1084" y="764" fill="#6EE7B7" font-family="Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">+$250.00</text>
+</svg>

@@ -35,6 +35,7 @@ const Navbar = () => {
     { id: "freelance", label: "Freelance" },
     { id: "achievements", label: "Achievements" },
     { id: "work", label: "Projects" },
+    { id: "designs", label: "UI/UX Designs" },
     { id: "education", label: "Education" },
   ];
 

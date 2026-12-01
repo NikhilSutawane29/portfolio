@@ -66,6 +66,12 @@ import cmLogo from "./assets/cm-BRsFreSw.png";
 import imagesearchLogo from "./assets/image_search-DK4y3Nxj.png";
 import removebgLogo from "./assets/remove_bg-BqLpl8aC.png";
 
+
+// Ui design image importing
+import ncard from "./assets/card.png";
+
+
+  
 export const SkillsInfo = [
   {
     title: "Frontend",
@@ -342,6 +348,25 @@ export const projects = [
   },
 ];
 
+
+
+// UI/UX Design format
+// Each design uses { id, title, image, url }; leave url empty until its Figma/live link is ready.
+export const designProjects = [
+  {
+    id: 0,
+    title: "Responsive-Card",
+    image: ncard,
+    url: "",
+  },
+];
+
+export const upcomingDesign = {
+  category: "New designs coming soon",
+  title: "A calmer digital wellness experience",
+  description:
+    "An upcoming mobile-first case study exploring simple daily habits, gentle progress feedback, and an accessible, low-friction user journey.",
+};
 
 
 
