@@ -43,6 +43,7 @@ import rag from "./assets/rag.png"
 import vectordb from "./assets/vectordb.jpeg"
 import fresherAi from "./assets/fresherai.png"
 import saiket from "./assets/saiket.jpeg"
+import cog from "./assets/cog.png"
 
 // Experience Section Logo's
 import webverseLogo from "./assets/webverse_logo-ChR_IocP.png";
@@ -134,10 +135,34 @@ export const SkillsInfo = [
 ];
 
 export const experiences = [
-  {
+    {
     id: 0,
+    img: cog,
+    role: "Full Stack Developer",
+    company: "Cognifyz Technologies",
+    type: "internship",
+    mode: "remote",
+    date: "Dec 2026",
+    desc: "Built full-stack web applications and scalable backend APIs using Node.js, Express.js, MongoDB, and EJS with client- and server-side validation. Implemented user authentication, API rate limiting, third-party API integrations, and Redis server-side caching with background task queues for optimized performance.",
+    skills: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React JS",
+      "Node JS",
+      "Redis",
+      "Tailwind CSS",
+      "MongoDb",
+      "REST APIs Auth",
+      "Rate Limiting",
+      "EJS",
+      "Redux",
+    ],
+  },
+  {
+    id: 1,
     img: webverseLogo,
-    role: "Fullstack Developer",
+    role: "Full Stack Developer",
     company: "Infosys Springboard",
     type: "internship",
     mode: "remote",
@@ -155,18 +180,6 @@ export const experiences = [
       "Redux",
     ],
     certificateUrl: "https://drive.google.com/file/d/1N4pSHwH5eg7FGAK9gS5w1XORii58syPm/view?usp=drive_link",
-  },
-  {
-    id: 1,
-    img: newtonschoolLogo,
-    role: "Frontend Intern",
-    company: "sololearn",
-    type: "internship",
-    mode: "remote",
-    date: "September 2021 - November 2021",
-    desc: "Designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
-    skills: ["HTML", "CSS", "Javascript", "Bootstrap", "Figma", "Material UI"],
-    certificateUrl: "",
   },
   {
     id: 2,
@@ -269,14 +282,14 @@ export const education = [
 export const projects = [
   {
     id: 0,
-    title: "Resume Builder",
+    title: "FresherAI",
     description:
-      "A resume-building platform that helps job seekers create professional ATS Friendly resumes. The application focuses on making resume creation easier through structured input, organized resume content to help users present their skills and experience clearly.",
-    image: githubdetLogo,
-    tags: ["MERN Stack, React.js, Context API, Express.js, MongoDB, Tailwind CSS"],
+      "An AI-powered career preparation platform built with a Dockerized microservices architecture and an Express API Gateway routing traffic across 5 independent services. Powered by LangGraph multi-agent workflows, it delivers automated ATS resume scoring, dynamic AI mock interviews with feedback reports, and personalized learning roadmaps—backed by Upstash Redis, Firebase Auth, and Razorpay.",
+    image: fresherAi,
+    tags: ["MERN Stack", "Tailwind CSS", "REST APIs", "MongoDB", "OpenAI API", "AI Agents", "LLM APIs", "Microservices", "Docker", "Redis", "LangGraph", "Firebase", "Razorpay"],
     github:
-      "https://github.com/NikhilSutawane29/react-resume-builder-web-app.git",
-    webapp: "https://react-resume-builder-client.onrender.com/",
+      "https://github.com/NikhilSutawane29/fresherAI",
+    webapp: "https://fresherai2.vercel.app",
   },
   {
     id: 1,
@@ -319,12 +332,23 @@ export const projects = [
   },
   {
     id: 4,
-    title: "FresherAI",
+    title: "Resume builder",
     description:
-      "An AI-powered career preparation platform built with a Dockerized microservices architecture and an Express API Gateway routing traffic across 5 independent services. Powered by LangGraph multi-agent workflows, it delivers automated ATS resume scoring, dynamic AI mock interviews with feedback reports, and personalized learning roadmaps—backed by Upstash Redis, Firebase Auth, and Razorpay.",
-    image: fresherAi,
-    tags: ["MERN Stack", "Tailwind CSS", "REST APIs", "MongoDB", "OpenAI API", "AI Agents", "LLM APIs", "Microservices", "Docker", "Redis", "LangGraph", "Firebase", "Razorpay"],
-    github: "https://github.com/NikhilSutawane29/fresherAI",
-    webapp: "https://fresherai2.vercel.app",
+      "A resume-building platform that helps job seekers create professional ATS Friendly resumes. The application focuses on making resume creation easier through structured input, organized resume content to help users present their skills and experience clearly.",
+    image: githubdetLogo,
+    tags: ["MERN Stack, React.js, Context API, Express.js, MongoDB, Tailwind CSS"],
+    github: "https://github.com/NikhilSutawane29/react-resume-builder-web-app.git",
+    webapp: "https://react-resume-builder-client.onrender.com",
   },
 ];
+
+
+
+
+
+
+
+
+
+
+
