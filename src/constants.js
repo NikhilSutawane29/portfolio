@@ -69,6 +69,7 @@ import removebgLogo from "./assets/remove_bg-BqLpl8aC.png";
 
 // Ui design image importing
 import ncard from "./assets/card.png";
+import pic from "./assets/pic.png"
 
 
   
@@ -355,9 +356,9 @@ export const projects = [
 export const designProjects = [
   {
     id: 0,
-    title: "Responsive-Card",
-    image: ncard,
-    url: "",
+    title: "Coffee-Shop Design",
+    image: pic,
+    url: "https://www.figma.com/design/QM4D5fuRUZSf8yB2QSMO1V/UI-UX?node-id=0-1&t=0rqHs5aeIwN7rBwB-1",
   },
 ];
 
